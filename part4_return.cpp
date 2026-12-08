@@ -1,6 +1,4 @@
 // ЛР5, программа 4: возврат объектов из функций. func1-3: локальный объект, func4-6: new.
-// Сборка: g++ -std=c++17 -Wall -o part4 part4_return.cpp
-// Копирования без оптимизации видно с флагом -fno-elide-constructors
 #include <iostream>
 using namespace std;
 
