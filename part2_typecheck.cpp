@@ -1,5 +1,4 @@
 // ЛР5, программа 2: classname(), isA(), опасное и безопасное приведение типов.
-// Сборка: g++ -std=c++17 -Wall -o part2 part2_typecheck.cpp
 #include <iostream>
 #include <string>
 #include <typeinfo>
