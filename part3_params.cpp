@@ -1,5 +1,4 @@
 // ЛР5, программа 3: передача объектов в функции по значению, указателю и ссылке.
-// Сборка: g++ -std=c++17 -Wall -o part3 part3_params.cpp
 #include <iostream>
 using namespace std;
 
