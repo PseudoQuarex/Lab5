@@ -1,5 +1,4 @@
 // ЛР5, программа 5: unique_ptr и shared_ptr.
-// Сборка: g++ -std=c++17 -Wall -o part5 part5_smart.cpp
 #include <iostream>
 #include <memory>
 using namespace std;
